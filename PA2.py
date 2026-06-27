@@ -1,8 +1,13 @@
 import random
 
 class Die:
-    def __init__(self, sides=6);
+    def __init__(self, sides=6):
         self.sides = sides
 
     def roll_die(self):
         print(random.randint(1, self.sides))
+
+die6 = Die(6)
+die10 = Die(10)
+die20 = Die(20)
+
