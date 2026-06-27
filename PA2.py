@@ -18,3 +18,7 @@ for i in range(10):
 print ("10 sided die:")
 for i in range(10):
     die10.roll_die()
+
+print ("20 sided die:")
+for i in range(10):
+    die20.roll_die()
