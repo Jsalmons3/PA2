@@ -11,3 +11,7 @@ die6 = Die(6)
 die10 = Die(10)
 die20 = Die(20)
 
+print ("6 sided die:")
+for i in range(10):
+    die6.roll_die()
+
