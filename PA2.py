@@ -15,3 +15,6 @@ print ("6 sided die:")
 for i in range(10):
     die6.roll_die()
 
+print ("10 sided die:")
+for i in range(10):
+    die10.roll_die()
